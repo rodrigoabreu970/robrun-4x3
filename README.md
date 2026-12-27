@@ -76,4 +76,4 @@ Corre o `desinstalar.bat` e apaga a pasta.
 
 [MIT](LICENSE): podes usar, alterar e partilhar.
 
-Desenvolvido por [Rodrigo Abreu](https://github.com/rodrigoabreu970) com apoio de IA (Claude). Projeto independente, sem ligação aos criadores do ROB RUN nem à NVIDIA.
+Desenvolvido por [Rodrigo Abreu](https://github.com/rodrigoabreu970). Projeto independente, sem ligação aos criadores do ROB RUN nem à NVIDIA.

@@ -53,4 +53,4 @@ Run `desinstalar.bat` and delete the folder.
 
 ## License
 
-[MIT](LICENSE). Made by [Rodrigo Abreu](https://github.com/rodrigoabreu970) with AI help (Claude). Independent project, not affiliated with the makers of ROB RUN or with NVIDIA.
+[MIT](LICENSE). Made by [Rodrigo Abreu](https://github.com/rodrigoabreu970). Independent project, not affiliated with the makers of ROB RUN or with NVIDIA.
